@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 st.set_page_config(page_title="AI Crypto Trader", page_icon="🤖", layout="wide")
 
 st.title("🤖 AI Crypto Trader")
-st.caption("Prototype de simulation — Binance Spot • Aucun ordre réel n'est envoyé")
+st.caption("Prototype de simulation — kraken Spot • Aucun ordre réel n'est envoyé")
 
 # --- Sidebar controls ---
 st.sidebar.header("Configuration")
