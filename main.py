@@ -19,7 +19,7 @@ refresh = st.sidebar.button("Actualiser les données")
 
 @st.cache_data(ttl=60)
 def get_market_data(pair, tf):
-    exchange = ccxt.binance({"enableRateLimit": True})
+    exchange = ccxt.kraken({"enableRateLimit": True})
     candles = exchange.fetch_ohlcv(pair, timeframe=tf, limit=250)
     df = pd.DataFrame(candles, columns=["timestamp", "open", "high", "low", "close", "volume"])
     df["timestamp"] = pd.to_datetime(df["timestamp"], unit="ms", utc=True)
